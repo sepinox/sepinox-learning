@@ -1,4 +1,4 @@
-# 👋 Hello, I am Sepi
+# 👋 Hello, I am sepinox
 
 🌱 I am learning programming step by step.
 
@@ -10,10 +10,10 @@
 
 ## 🚀 My first website
 
-https://soodabemortazavian.github.io/Soodabeh_lerning/
+https://sepinox.github.io/sepinox-learning/
 
 ## 🎯 My Goal
 
 Build small projects, learn every day, and become a developer.
-## ❤️I love progamming❤️
 
+## ❤️ I love programming ❤️
