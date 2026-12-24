@@ -12,6 +12,8 @@
 
 https://soodabemortazavian.github.io/Soodabeh_lerning/
 
-## 🎯 Goal
+## 🎯 My Goal
 
 Build small projects, learn every day, and become a developer.
+## ❤️I love progamming❤️
+
